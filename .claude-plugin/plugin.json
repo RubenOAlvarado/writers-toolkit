@@ -1,0 +1,9 @@
+{
+  "name": "writers-toolkit",
+  "description": "Progressive-interview skills for developing narrative fiction — any format.",
+  "version": "1.0.0",
+  "author": { "name": "RubenOAlvarado" },
+  "license": "MIT",
+  "homepage": "https://github.com/RubenOAlvarado/writers-toolkit",
+  "repository": "https://github.com/RubenOAlvarado/writers-toolkit"
+}

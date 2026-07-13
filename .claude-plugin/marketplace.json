@@ -1,0 +1,11 @@
+{
+  "name": "writers-toolkit",
+  "owner": { "name": "RubenOAlvarado" },
+  "plugins": [
+    {
+      "name": "writers-toolkit",
+      "source": "./",
+      "description": "Progressive-interview skills for developing narrative fiction — any format."
+    }
+  ]
+}
