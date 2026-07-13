@@ -102,6 +102,8 @@ Generate one self-contained document, `[character-name].md`:
 ---
 title: [Character name] — [Story title]
 role: minor-character
+genre: [genre(s) of the story]
+status: [the story's current status, if known]
 story: [kebab-case slug of the story]
 ---
 

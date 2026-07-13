@@ -183,6 +183,8 @@ sections:
 ---
 title: [Character name] — [Story title]
 role: [protagonist / antagonist / own-arc]
+genre: [genre(s) of the story]
+status: [the story's current status, if known]
 story: [kebab-case slug of the story]
 ---
 
