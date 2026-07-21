@@ -13,8 +13,8 @@ document you can keep, edit, or feed into the next skill.
 | Skill | What it does |
 |---|---|
 | `new-story` | Takes a vague premise to a concrete story: format, tone, protagonist, conflict, arc, theme, structure. |
-| `worldbuilding` | Builds a story's world: rules, central irony, power structure, everyday texture, key spaces. |
-| `write-synopsis` | Generates logline, pitch, synopsis, and a beat-by-beat outline. |
+| `worldbuilding` | Builds a story's world: a universal core (premise, rules, sensory identity, pressure on the story) plus optional lenses for whatever the world leans on. |
+| `plan-story` | Turns a conceived story into its development documents: logline, pitch, synopsis, and a structure-driven outline. |
 | `create-character` | Deep 9-section sheet for protagonists, antagonists, and characters with their own arc. |
 | `create-minor-character` | Quick sheet for supporting/background characters. |
 

@@ -21,6 +21,14 @@ Conduct the interview in the same language the user writes in.
 **5-6 questions total**, no long phases or psychological blocks. The
 interview should be completable in a single conversational turn.
 
+**Meet the writer where they are — without slowing this down.** This skill's
+value is speed, so don't add an experience-calibration question here. Instead
+infer the writer's level from the conversation (and from the story documents,
+if any) and adapt: for a beginner, gloss any craft term in one line and give
+a concrete example; for someone fluent, just ask. If a beginner blanks on a
+question, offer 2-3 options anchored to their story rather than re-asking —
+but keep the whole thing to one turn.
+
 ## When to use it
 
 - A character who appears in a few scenes and has no transformation of
@@ -37,27 +45,29 @@ small, and their change matters to the story → use `create-character`.
 
 A minor character **exists in relation to the protagonist.**
 A character with their own arc **exists for themselves**, and their
-change affects the plot even if they're not the center of it.
+change affects the plot even if they're not the center of it. *(An arc is
+the change a character goes through over the story.)*
 
 If unsure which to use: does their story matter if you remove the
 protagonist? No → `create-minor-character`. Yes → `create-character`.
 
 ## The interview (in order)
 
-**1. Dramatic function**
-What does this character do in the story? What do they give the
-protagonist or the plot: information, an obstacle, relief, contrast,
-pressure?
+**1. What job do they do in the story?** *(their dramatic function — the
+reason a scene needs them)*
+What do they give the protagonist or the plot: information, an obstacle,
+comic relief, contrast, pressure? That short menu doubles as options if the
+writer isn't sure — which one fits?
 
 **2. Relationship to the protagonist (or the world)**
 How do they know each other / relate? What does this character feel
 toward the protagonist — even if they never say it?
 
 **3. Two or three physical traits that make them recognizable**
-Something reusable as an anchor: distinctive clothing, a facial feature,
-a way of sitting. Don't describe the whole body — just what sets them
-apart. (For prose: a sensory detail the reader can hold onto instead of a
-visual one, if that fits the format better.)
+A detail you can bring back every time they appear: distinctive clothing, a
+facial feature, a way of sitting. Don't describe the whole body — just what
+sets them apart. (For prose: a sensory detail the reader can hold onto
+instead of a visual one, if that fits the format better.)
 
 **4. How they sound and how they move**
 Do they talk a lot or a little? Do they have a phrase, a tic, or a
@@ -69,7 +79,8 @@ It can be the same thing every time (that's already a character trait)
 or vary scene to scene.
 
 **6. A detail that saves them from being a type** *(optional, only if
-the character needs it)*
+the character needs it — a "type" is the stock version: the generic mean
+boss, the wise old mentor)*
 Something unexpected that makes them human without making them complex:
 an odd collection, a ridiculous fear, a passion that clashes with who
 they seem to be. One thing, no more.
