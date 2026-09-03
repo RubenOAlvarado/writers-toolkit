@@ -265,10 +265,10 @@ before naming what it is:
 
 Then tell the user what's in it and what's still open.
 
-If the user is working in Claude Code and appears to be maintaining a
-project folder for this story, ask once whether to save it there instead
-of just returning the document. Don't assume a project folder exists, and
-don't repeat this question in future turns.
+If the user appears to be maintaining a project folder for this story,
+ask once whether to save it there instead of just returning the document.
+Don't assume a project folder exists, and don't repeat this question in
+future turns.
 
 Mention that `worldbuilding`, `create-character`, and
 `create-minor-character` are available next steps if the user wants to go

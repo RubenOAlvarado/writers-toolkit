@@ -311,7 +311,7 @@ story: [kebab-case slug of the story]
 Don't ask whether to generate it — do it, then say what's in it and what's
 still open.
 
-If the user is working in Claude Code and appears to be maintaining a
-project folder for this story's cast, ask once whether to save this
-character's file there instead of just returning the document. Don't
-assume a project folder exists.
+If the user appears to be maintaining a project folder for this story's
+cast, ask once whether to save this character's file there instead of
+just returning the document. Don't assume a project folder exists, and
+don't repeat this question in future turns.

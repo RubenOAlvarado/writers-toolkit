@@ -1,12 +1,15 @@
 # writers-toolkit
 
-Progressive-interview Claude skills for developing narrative fiction — any
-format: comics, graphic novels, prose novels, screenplays, short stories,
-illustrated series.
+Progressive-interview [Agent Skills](https://agentskills.io/specification)
+for developing narrative fiction — any format: comics, graphic novels,
+prose novels, screenplays, short stories, illustrated series.
 
 Each skill runs a structured interview (one question at a time, never
 accepting vague answers) and hands back a single, self-contained markdown
 document you can keep, edit, or feed into the next skill.
+
+Works with any agent that implements the format: OpenCode, Claude Code,
+Cursor, Codex, Copilot, and others.
 
 ## Skills
 
@@ -18,22 +21,26 @@ document you can keep, edit, or feed into the next skill.
 | `create-character` | Deep 9-section sheet for protagonists, antagonists, and characters with their own arc. |
 | `create-minor-character` | Quick sheet for supporting/background characters. |
 
-## Install (Claude Code)
+## Install
+
+```
+npx skills add RubenOAlvarado/writers-toolkit
+```
+
+Then talk naturally — e.g. "I have an idea for a story" triggers
+`new-story`, "I want to build the world of X" triggers `worldbuilding`.
+
+Each folder under `skills/` is also a standalone skill: zip any one of
+them and upload it in a client that accepts a single skill file.
+
+### Claude Code plugin
 
 ```
 /plugin marketplace add RubenOAlvarado/writers-toolkit
 /plugin install writers-toolkit@writers-toolkit
 ```
 
-Then just talk naturally — e.g. "I have an idea for a story" triggers
-`new-story`, "I want to build the world of X" triggers `worldbuilding`.
 Skills can also be invoked explicitly as `/writers-toolkit:new-story`.
-
-## Use on claude.ai
-
-Each folder under `skills/` is a standalone [Agent Skill](https://agentskills.io/specification)
-— zip any one of them and upload it individually under Settings →
-Capabilities → Skills if you're not using Claude Code.
 
 ## Language
 

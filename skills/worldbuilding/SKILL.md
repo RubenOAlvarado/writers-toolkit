@@ -288,6 +288,7 @@ story: [kebab-case slug of the story]
 Don't ask whether to generate it — do it, then say which sections stayed
 open.
 
-If the user is working in Claude Code and appears to be maintaining a
-project folder for this story, ask once whether to save it there instead
-of just returning the document. Don't assume a project folder exists.
+If the user appears to be maintaining a project folder for this story,
+ask once whether to save it there instead of just returning the document.
+Don't assume a project folder exists, and don't repeat this question in
+future turns.

@@ -301,7 +301,7 @@ story: [kebab-case slug of the story]
 If only one level was generated, only include that section. Don't ask
 whether to save it — do it, then say what was generated.
 
-If the user is working in Claude Code and appears to be maintaining a
-project folder for this story with an existing plan/synopsis/outline
-document, ask once whether to update that file in place instead of returning
-a new one. Don't assume a project folder exists.
+If the user appears to be maintaining a project folder for this story
+with an existing plan/synopsis/outline document, ask once whether to
+update that file in place instead of returning a new one. Don't assume a
+project folder exists, and don't repeat this question in future turns.
